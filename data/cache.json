@@ -3,9 +3,10 @@
   "title": "Fidelix Memory Radar",
   "subtitle": "메모리 업황과 피어 실적을 한 화면에서 추적합니다",
   "system": {
-    "lastRefresh": "2026-11-29T21:33:48+09:00",
+    "lastRefresh": "2026-11-30T06:35:23+09:00",
     "lastRefreshReason": "github-pages",
     "lastRefreshErrors": [
+      "SSE: 데이터 요청 실패: HTTP Error 403: Forbidden",
       "GDS IR: 데이터 요청 실패: HTTP Error 403: Forbidden",
       "VNET IR: 데이터 요청 실패: HTTP Error 403: Forbidden"
     ],
@@ -35,7 +36,7 @@
         "currency": "KRW",
         "basis": "별도, 누적 기준일 수 있음"
       },
-      "updatedAt": "2026-11-29T21:28:22+09:00",
+      "updatedAt": "2026-11-30T06:29:21+09:00",
       "verification": "official",
       "sourceLabel": "OpenDART 연결재무제표",
       "sourceUrl": "https://opendart.fss.or.kr/",
@@ -201,7 +202,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-11-29T21:33:51+09:00",
+      "updatedAt": "2026-11-30T06:35:26+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -585,7 +586,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-11-29T21:33:53+09:00",
+      "updatedAt": "2026-11-30T06:35:28+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -969,7 +970,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-11-29T21:33:50+09:00",
+      "updatedAt": "2026-11-30T06:35:24+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -1353,7 +1354,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-11-29T21:33:54+09:00",
+      "updatedAt": "2026-11-30T06:35:29+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -1903,7 +1904,7 @@
         "currency": "KRW",
         "basis": "연결, 누적 기준일 수 있음"
       },
-      "updatedAt": "2026-11-29T21:28:28+09:00",
+      "updatedAt": "2026-11-30T06:29:26+09:00",
       "verification": "official",
       "sourceLabel": "OpenDART 연결재무제표",
       "sourceUrl": "https://opendart.fss.or.kr/",
@@ -2334,7 +2335,7 @@
       "name": "대만거래소 OpenAPI",
       "status": "live",
       "message": "대만 4사 월매출·분기실적 갱신 완료 (2026Q3)",
-      "checkedAt": "2026-11-29T21:33:54+09:00",
+      "checkedAt": "2026-11-30T06:35:29+09:00",
       "url": "https://openapi.twse.com.tw/"
     },
     {
@@ -2342,15 +2343,15 @@
       "name": "OpenDART",
       "status": "live",
       "message": "국내 2개사 재무·공시 갱신 완료",
-      "checkedAt": "2026-11-29T21:28:29+09:00",
+      "checkedAt": "2026-11-30T06:29:28+09:00",
       "url": "https://opendart.fss.or.kr/"
     },
     {
       "id": "sse",
       "name": "상하이거래소",
-      "status": "live",
-      "message": "Dosilicon 최근 공시 6건 확인",
-      "checkedAt": "2026-11-29T21:24:52+09:00",
+      "status": "error",
+      "message": "데이터 요청 실패: HTTP Error 403: Forbidden",
+      "checkedAt": "2026-11-30T06:25:30+09:00",
       "url": "https://www.sse.com.cn/"
     },
     {
@@ -2358,7 +2359,7 @@
       "name": "DRAMeXchange",
       "status": "live",
       "message": "DDR4/DDR5 현물가 2026-11-27 갱신 완료",
-      "checkedAt": "2026-11-29T21:24:54+09:00",
+      "checkedAt": "2026-11-30T06:25:32+09:00",
       "url": "https://www.dramexchange.com/"
     },
     {
@@ -2366,7 +2367,7 @@
       "name": "GDS 공식 IR",
       "status": "error",
       "message": "데이터 요청 실패: HTTP Error 403: Forbidden",
-      "checkedAt": "2026-11-29T21:24:54+09:00",
+      "checkedAt": "2026-11-30T06:25:33+09:00",
       "url": "https://investors.gds-services.com/financial-information/quarterly-results/"
     },
     {
@@ -2374,7 +2375,7 @@
       "name": "VNET 공식 IR",
       "status": "error",
       "message": "데이터 요청 실패: HTTP Error 403: Forbidden",
-      "checkedAt": "2026-11-29T21:24:55+09:00",
+      "checkedAt": "2026-11-30T06:25:33+09:00",
       "url": "https://ir.vnet.com/financial-information/quarterly-results/"
     }
   ],
@@ -2533,7 +2534,7 @@
     ]
   },
   "spotPrices": {
-    "updatedAt": "2026-11-29T21:24:54+09:00",
+    "updatedAt": "2026-11-30T06:25:32+09:00",
     "sourceLabel": "StockEasy / DRAMeXchange",
     "sourceUrl": "https://stockeasy.intellio.kr/market-analysis?tab=memory-prices",
     "note": "과거 90일은 StockEasy 메모리 화면 툴팁에서 수집했고, 이후 같은 DDR4 8Gb·DDR5 16Gb 품목의 공개 DRAMeXchange Session Average를 자동 누적합니다.",
