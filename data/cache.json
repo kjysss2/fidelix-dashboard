@@ -3,11 +3,10 @@
   "title": "Fidelix Memory Radar",
   "subtitle": "메모리 업황과 피어 실적을 한 화면에서 추적합니다",
   "system": {
-    "lastRefresh": "2026-12-10T13:38:44+09:00",
+    "lastRefresh": "2026-12-11T06:21:28+09:00",
     "lastRefreshReason": "github-pages",
     "lastRefreshErrors": [
       "ESMT official IR monthly revenue: 데이터 요청 실패: HTTP Error 403: Forbidden",
-      "SSE: 데이터 요청 실패: <urlopen error [Errno 101] Network is unreachable>",
       "GDS IR: 데이터 요청 실패: HTTP Error 403: Forbidden",
       "VNET IR: 데이터 요청 실패: HTTP Error 403: Forbidden"
     ],
@@ -37,7 +36,7 @@
         "currency": "KRW",
         "basis": "별도, 누적 기준일 수 있음"
       },
-      "updatedAt": "2026-12-10T13:32:18+09:00",
+      "updatedAt": "2026-12-11T06:16:14+09:00",
       "verification": "official",
       "sourceLabel": "OpenDART 연결재무제표",
       "sourceUrl": "https://opendart.fss.or.kr/",
@@ -203,7 +202,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-10T13:38:48+09:00",
+      "updatedAt": "2026-12-11T06:21:31+09:00",
       "verification": "official",
       "sourceLabel": "Winbond official IR",
       "sourceUrl": "https://www.winbond.com/hq/about-winbond/investor/financial-information/monthly-revenue/?__locale=en",
@@ -587,7 +586,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-10T13:38:51+09:00",
+      "updatedAt": "2026-12-11T06:21:36+09:00",
       "verification": "official",
       "sourceLabel": "Nanya official IR",
       "sourceUrl": "https://www.nanya.com/en/IR/16/?IRId=14214",
@@ -971,7 +970,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-10T13:38:46+09:00",
+      "updatedAt": "2026-12-11T06:21:30+09:00",
       "verification": "official",
       "sourceLabel": "Macronix official IR",
       "sourceUrl": "https://www.macronix.com/en-us/about/investor-relations/Pages/monthly-sales.aspx",
@@ -1355,7 +1354,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-10T13:38:52+09:00",
+      "updatedAt": "2026-12-11T06:21:40+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -1739,7 +1738,7 @@
         "currency": "CNY",
         "basis": "H1 예비, CNY million"
       },
-      "updatedAt": "2026-12-09T22:24:07+09:00",
+      "updatedAt": "2026-12-11T06:12:47+09:00",
       "verification": "official-monitor",
       "sourceLabel": "2026년 반기 실적예고",
       "sourceUrl": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-21/688110_20260721_8A63.pdf",
@@ -1905,7 +1904,7 @@
         "currency": "KRW",
         "basis": "연결, 누적 기준일 수 있음"
       },
-      "updatedAt": "2026-12-10T13:32:24+09:00",
+      "updatedAt": "2026-12-11T06:16:19+09:00",
       "verification": "official",
       "sourceLabel": "OpenDART 연결재무제표",
       "sourceUrl": "https://opendart.fss.or.kr/",
@@ -2132,6 +2131,17 @@
   ],
   "feed": [
     {
+      "id": "sse-2026-12-11-4477855027295547239",
+      "companyId": "dosilicon",
+      "company": "Dosilicon",
+      "date": "2026-12-11",
+      "title": "关于2023年限制性股票激励计划预留授予部分第三个归属期、2024年限制性股票激励计划预留授予部分第二个归属期归属结果暨股份上市公告（定向发行股份）",
+      "type": "공시",
+      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-11/688110_20261211_OQQI.pdf",
+      "source": "SSE",
+      "isNew": true
+    },
+    {
       "id": "dart-20261209900496",
       "companyId": "fidelix",
       "company": "피델릭스",
@@ -2176,7 +2186,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2026-12-01-4560856929295289756",
+      "id": "sse-2026-12-01-4770031350802819896",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-12-01",
@@ -2187,7 +2197,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2026-11-28-5414122861115024",
+      "id": "sse-2026-11-28-5464096998814031267",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-11-28",
@@ -2198,7 +2208,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2026-11-28-2638395810818947662",
+      "id": "sse-2026-11-28-8136369094141106598",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-11-28",
@@ -2209,7 +2219,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2026-11-28-1080051371168045736",
+      "id": "sse-2026-11-28-6111836719622111331",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-11-28",
@@ -2253,24 +2263,13 @@
       "isNew": true
     },
     {
-      "id": "sse-2026-11-12-5354891674205854694",
+      "id": "sse-2026-11-12-5344346062025021824",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-11-12",
       "title": "关于控股股东及其一致行动人权益变动触及1%刻度的提示性公告",
       "type": "공시",
       "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-12/688110_20261112_2LAK.pdf",
-      "source": "SSE",
-      "isNew": true
-    },
-    {
-      "id": "sse-2026-11-07-7517671566866269092",
-      "companyId": "dosilicon",
-      "company": "Dosilicon",
-      "date": "2026-11-07",
-      "title": "关于控股股东首次增持公司股份暨增持股份进展的公告",
-      "type": "공시",
-      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-07/688110_20261107_73V9.pdf",
       "source": "SSE",
       "isNew": true
     },
@@ -2336,7 +2335,7 @@
       "name": "대만거래소 OpenAPI",
       "status": "live",
       "message": "대만 4사 월매출·분기실적 갱신 완료 (2026Q3)",
-      "checkedAt": "2026-12-10T13:38:52+09:00",
+      "checkedAt": "2026-12-11T06:21:40+09:00",
       "url": "https://openapi.twse.com.tw/"
     },
     {
@@ -2344,15 +2343,15 @@
       "name": "OpenDART",
       "status": "live",
       "message": "국내 2개사 재무·공시 갱신 완료",
-      "checkedAt": "2026-12-10T13:32:25+09:00",
+      "checkedAt": "2026-12-11T06:16:19+09:00",
       "url": "https://opendart.fss.or.kr/"
     },
     {
       "id": "sse",
       "name": "상하이거래소",
-      "status": "error",
-      "message": "데이터 요청 실패: <urlopen error [Errno 101] Network is unreachable>",
-      "checkedAt": "2026-12-10T13:28:08+09:00",
+      "status": "live",
+      "message": "Dosilicon 최근 공시 6건 확인",
+      "checkedAt": "2026-12-11T06:12:47+09:00",
       "url": "https://www.sse.com.cn/"
     },
     {
@@ -2360,7 +2359,7 @@
       "name": "DRAMeXchange",
       "status": "live",
       "message": "DDR4/DDR5 현물가 2026-12-10 갱신 완료",
-      "checkedAt": "2026-12-10T13:28:09+09:00",
+      "checkedAt": "2026-12-11T06:12:50+09:00",
       "url": "https://www.dramexchange.com/"
     },
     {
@@ -2368,7 +2367,7 @@
       "name": "GDS 공식 IR",
       "status": "error",
       "message": "데이터 요청 실패: HTTP Error 403: Forbidden",
-      "checkedAt": "2026-12-10T13:28:10+09:00",
+      "checkedAt": "2026-12-11T06:12:50+09:00",
       "url": "https://investors.gds-services.com/financial-information/quarterly-results/"
     },
     {
@@ -2376,7 +2375,7 @@
       "name": "VNET 공식 IR",
       "status": "error",
       "message": "데이터 요청 실패: HTTP Error 403: Forbidden",
-      "checkedAt": "2026-12-10T13:28:10+09:00",
+      "checkedAt": "2026-12-11T06:12:51+09:00",
       "url": "https://ir.vnet.com/financial-information/quarterly-results/"
     }
   ],
@@ -2535,7 +2534,7 @@
     ]
   },
   "spotPrices": {
-    "updatedAt": "2026-12-10T13:28:09+09:00",
+    "updatedAt": "2026-12-11T06:12:50+09:00",
     "sourceLabel": "StockEasy / DRAMeXchange",
     "sourceUrl": "https://stockeasy.intellio.kr/market-analysis?tab=memory-prices",
     "note": "과거 90일은 StockEasy 메모리 화면 툴팁에서 수집했고, 이후 같은 DDR4 8Gb·DDR5 16Gb 품목의 공개 DRAMeXchange Session Average를 자동 누적합니다.",
@@ -2548,7 +2547,7 @@
         "color": "#2e7a8f",
         "latest": {
           "date": "2026-12-10",
-          "sourceTime": "2026-12-10 11:00 GMT+8",
+          "sourceTime": "2026-12-10 18:10 GMT+8",
           "average": 55.833,
           "change": -0.6,
           "dailyHigh": 70.0,
@@ -4116,7 +4115,7 @@
           },
           {
             "date": "2026-12-10",
-            "sourceTime": "2026-12-10 11:00 GMT+8",
+            "sourceTime": "2026-12-10 18:10 GMT+8",
             "average": 55.833,
             "change": -0.6,
             "dailyHigh": 70.0,
@@ -4135,7 +4134,7 @@
         "color": "#9a6f2e",
         "latest": {
           "date": "2026-12-10",
-          "sourceTime": "2026-12-10 11:00 GMT+8",
+          "sourceTime": "2026-12-10 18:10 GMT+8",
           "average": 40.607,
           "change": -0.22,
           "dailyHigh": 72.0,
@@ -5703,7 +5702,7 @@
           },
           {
             "date": "2026-12-10",
-            "sourceTime": "2026-12-10 11:00 GMT+8",
+            "sourceTime": "2026-12-10 18:10 GMT+8",
             "average": 40.607,
             "change": -0.22,
             "dailyHigh": 72.0,
