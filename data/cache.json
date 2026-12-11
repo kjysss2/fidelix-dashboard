@@ -3,7 +3,7 @@
   "title": "Fidelix Memory Radar",
   "subtitle": "메모리 업황과 피어 실적을 한 화면에서 추적합니다",
   "system": {
-    "lastRefresh": "2026-12-11T06:21:28+09:00",
+    "lastRefresh": "2026-12-11T20:04:52+09:00",
     "lastRefreshReason": "github-pages",
     "lastRefreshErrors": [
       "ESMT official IR monthly revenue: 데이터 요청 실패: HTTP Error 403: Forbidden",
@@ -36,7 +36,7 @@
         "currency": "KRW",
         "basis": "별도, 누적 기준일 수 있음"
       },
-      "updatedAt": "2026-12-11T06:16:14+09:00",
+      "updatedAt": "2026-12-11T20:04:02+09:00",
       "verification": "official",
       "sourceLabel": "OpenDART 연결재무제표",
       "sourceUrl": "https://opendart.fss.or.kr/",
@@ -202,7 +202,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-11T06:21:31+09:00",
+      "updatedAt": "2026-12-11T20:05:07+09:00",
       "verification": "official",
       "sourceLabel": "Winbond official IR",
       "sourceUrl": "https://www.winbond.com/hq/about-winbond/investor/financial-information/monthly-revenue/?__locale=en",
@@ -586,7 +586,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-11T06:21:36+09:00",
+      "updatedAt": "2026-12-11T20:05:22+09:00",
       "verification": "official",
       "sourceLabel": "Nanya official IR",
       "sourceUrl": "https://www.nanya.com/en/IR/16/?IRId=14214",
@@ -970,7 +970,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-11T06:21:30+09:00",
+      "updatedAt": "2026-12-11T20:04:56+09:00",
       "verification": "official",
       "sourceLabel": "Macronix official IR",
       "sourceUrl": "https://www.macronix.com/en-us/about/investor-relations/Pages/monthly-sales.aspx",
@@ -1354,7 +1354,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-11T06:21:40+09:00",
+      "updatedAt": "2026-12-11T20:05:43+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -1738,7 +1738,7 @@
         "currency": "CNY",
         "basis": "H1 예비, CNY million"
       },
-      "updatedAt": "2026-12-11T06:12:47+09:00",
+      "updatedAt": "2026-12-11T20:03:50+09:00",
       "verification": "official-monitor",
       "sourceLabel": "2026년 반기 실적예고",
       "sourceUrl": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-21/688110_20260721_8A63.pdf",
@@ -1904,7 +1904,7 @@
         "currency": "KRW",
         "basis": "연결, 누적 기준일 수 있음"
       },
-      "updatedAt": "2026-12-11T06:16:19+09:00",
+      "updatedAt": "2026-12-11T20:04:04+09:00",
       "verification": "official",
       "sourceLabel": "OpenDART 연결재무제표",
       "sourceUrl": "https://opendart.fss.or.kr/",
@@ -2131,7 +2131,7 @@
   ],
   "feed": [
     {
-      "id": "sse-2026-12-11-4477855027295547239",
+      "id": "sse-2026-12-11-7734308512747398070",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-12-11",
@@ -2186,7 +2186,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2026-12-01-4770031350802819896",
+      "id": "sse-2026-12-01-7538897628379471646",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-12-01",
@@ -2197,7 +2197,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2026-11-28-5464096998814031267",
+      "id": "sse-2026-11-28-4360953405308766438",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-11-28",
@@ -2208,7 +2208,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2026-11-28-8136369094141106598",
+      "id": "sse-2026-11-28-2421043425464123822",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-11-28",
@@ -2219,7 +2219,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2026-11-28-6111836719622111331",
+      "id": "sse-2026-11-28-8556360538674894415",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-11-28",
@@ -2263,7 +2263,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2026-11-12-5344346062025021824",
+      "id": "sse-2026-11-12-8216336353293595720",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-11-12",
@@ -2335,7 +2335,7 @@
       "name": "대만거래소 OpenAPI",
       "status": "live",
       "message": "대만 4사 월매출·분기실적 갱신 완료 (2026Q3)",
-      "checkedAt": "2026-12-11T06:21:40+09:00",
+      "checkedAt": "2026-12-11T20:05:43+09:00",
       "url": "https://openapi.twse.com.tw/"
     },
     {
@@ -2343,7 +2343,7 @@
       "name": "OpenDART",
       "status": "live",
       "message": "국내 2개사 재무·공시 갱신 완료",
-      "checkedAt": "2026-12-11T06:16:19+09:00",
+      "checkedAt": "2026-12-11T20:04:05+09:00",
       "url": "https://opendart.fss.or.kr/"
     },
     {
@@ -2351,15 +2351,15 @@
       "name": "상하이거래소",
       "status": "live",
       "message": "Dosilicon 최근 공시 6건 확인",
-      "checkedAt": "2026-12-11T06:12:47+09:00",
+      "checkedAt": "2026-12-11T20:03:50+09:00",
       "url": "https://www.sse.com.cn/"
     },
     {
       "id": "dramexchange",
       "name": "DRAMeXchange",
       "status": "live",
-      "message": "DDR4/DDR5 현물가 2026-12-10 갱신 완료",
-      "checkedAt": "2026-12-11T06:12:50+09:00",
+      "message": "DDR4/DDR5 현물가 2026-12-11 갱신 완료",
+      "checkedAt": "2026-12-11T20:03:52+09:00",
       "url": "https://www.dramexchange.com/"
     },
     {
@@ -2367,7 +2367,7 @@
       "name": "GDS 공식 IR",
       "status": "error",
       "message": "데이터 요청 실패: HTTP Error 403: Forbidden",
-      "checkedAt": "2026-12-11T06:12:50+09:00",
+      "checkedAt": "2026-12-11T20:03:52+09:00",
       "url": "https://investors.gds-services.com/financial-information/quarterly-results/"
     },
     {
@@ -2375,7 +2375,7 @@
       "name": "VNET 공식 IR",
       "status": "error",
       "message": "데이터 요청 실패: HTTP Error 403: Forbidden",
-      "checkedAt": "2026-12-11T06:12:51+09:00",
+      "checkedAt": "2026-12-11T20:03:53+09:00",
       "url": "https://ir.vnet.com/financial-information/quarterly-results/"
     }
   ],
@@ -2534,7 +2534,7 @@
     ]
   },
   "spotPrices": {
-    "updatedAt": "2026-12-11T06:12:50+09:00",
+    "updatedAt": "2026-12-11T20:03:52+09:00",
     "sourceLabel": "StockEasy / DRAMeXchange",
     "sourceUrl": "https://stockeasy.intellio.kr/market-analysis?tab=memory-prices",
     "note": "과거 90일은 StockEasy 메모리 화면 툴팁에서 수집했고, 이후 같은 DDR4 8Gb·DDR5 16Gb 품목의 공개 DRAMeXchange Session Average를 자동 누적합니다.",
@@ -2546,14 +2546,14 @@
         "unit": "USD",
         "color": "#2e7a8f",
         "latest": {
-          "date": "2026-12-10",
-          "sourceTime": "2026-12-10 18:10 GMT+8",
-          "average": 55.833,
-          "change": -0.6,
-          "dailyHigh": 70.0,
-          "dailyLow": 39.0,
-          "sessionHigh": 70.0,
-          "sessionLow": 39.0,
+          "date": "2026-12-11",
+          "sourceTime": "2026-12-11 18:10 GMT+8",
+          "average": 54.833,
+          "change": -1.79,
+          "dailyHigh": 68.0,
+          "dailyLow": 38.0,
+          "sessionHigh": 68.0,
+          "sessionLow": 38.0,
           "source": "DRAMeXchange"
         },
         "history": [
@@ -4123,6 +4123,17 @@
             "sessionHigh": 70.0,
             "sessionLow": 39.0,
             "source": "DRAMeXchange"
+          },
+          {
+            "date": "2026-12-11",
+            "sourceTime": "2026-12-11 18:10 GMT+8",
+            "average": 54.833,
+            "change": -1.79,
+            "dailyHigh": 68.0,
+            "dailyLow": 38.0,
+            "sessionHigh": 68.0,
+            "sessionLow": 38.0,
+            "source": "DRAMeXchange"
           }
         ]
       },
@@ -4133,13 +4144,13 @@
         "unit": "USD",
         "color": "#9a6f2e",
         "latest": {
-          "date": "2026-12-10",
-          "sourceTime": "2026-12-10 18:10 GMT+8",
-          "average": 40.607,
-          "change": -0.22,
-          "dailyHigh": 72.0,
+          "date": "2026-12-11",
+          "sourceTime": "2026-12-11 18:10 GMT+8",
+          "average": 40.321,
+          "change": -0.7,
+          "dailyHigh": 70.0,
           "dailyLow": 24.0,
-          "sessionHigh": 72.0,
+          "sessionHigh": 70.0,
           "sessionLow": 24.0,
           "source": "DRAMeXchange"
         },
@@ -5708,6 +5719,17 @@
             "dailyHigh": 72.0,
             "dailyLow": 24.0,
             "sessionHigh": 72.0,
+            "sessionLow": 24.0,
+            "source": "DRAMeXchange"
+          },
+          {
+            "date": "2026-12-11",
+            "sourceTime": "2026-12-11 18:10 GMT+8",
+            "average": 40.321,
+            "change": -0.7,
+            "dailyHigh": 70.0,
+            "dailyLow": 24.0,
+            "sessionHigh": 70.0,
             "sessionLow": 24.0,
             "source": "DRAMeXchange"
           }

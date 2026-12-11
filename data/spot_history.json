@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:12:50+09:00",
+  "updatedAt": "2026-12-11T20:03:52+09:00",
   "sourceLabel": "StockEasy / DRAMeXchange",
   "sourceUrl": "https://stockeasy.intellio.kr/market-analysis?tab=memory-prices",
   "products": [
@@ -1576,6 +1576,17 @@
           "sessionHigh": 70.0,
           "sessionLow": 39.0,
           "source": "DRAMeXchange"
+        },
+        {
+          "date": "2026-12-11",
+          "sourceTime": "2026-12-11 18:10 GMT+8",
+          "average": 54.833,
+          "change": -1.79,
+          "dailyHigh": 68.0,
+          "dailyLow": 38.0,
+          "sessionHigh": 68.0,
+          "sessionLow": 38.0,
+          "source": "DRAMeXchange"
         }
       ]
     },
@@ -3150,6 +3161,17 @@
           "dailyHigh": 72.0,
           "dailyLow": 24.0,
           "sessionHigh": 72.0,
+          "sessionLow": 24.0,
+          "source": "DRAMeXchange"
+        },
+        {
+          "date": "2026-12-11",
+          "sourceTime": "2026-12-11 18:10 GMT+8",
+          "average": 40.321,
+          "change": -0.7,
+          "dailyHigh": 70.0,
+          "dailyLow": 24.0,
+          "sessionHigh": 70.0,
           "sessionLow": 24.0,
           "source": "DRAMeXchange"
         }
