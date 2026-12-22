@@ -3,11 +3,10 @@
   "title": "Fidelix Memory Radar",
   "subtitle": "메모리 업황과 피어 실적을 한 화면에서 추적합니다",
   "system": {
-    "lastRefresh": "2026-12-22T04:21:23+09:00",
+    "lastRefresh": "2026-12-22T10:55:50+09:00",
     "lastRefreshReason": "github-pages",
     "lastRefreshErrors": [
-      "ESMT official IR monthly revenue: 데이터 요청 실패: HTTP Error 403: Forbidden",
-      "SSE: 데이터 요청 실패: <urlopen error [Errno 104] Connection reset by peer>"
+      "ESMT official IR monthly revenue: 데이터 요청 실패: HTTP Error 403: Forbidden"
     ],
     "refreshing": false,
     "dartConfigured": false
@@ -35,7 +34,7 @@
         "currency": "KRW",
         "basis": "별도, 누적 기준일 수 있음"
       },
-      "updatedAt": "2026-12-22T04:20:33+09:00",
+      "updatedAt": "2026-12-22T10:49:24+09:00",
       "verification": "official",
       "sourceLabel": "OpenDART 연결재무제표",
       "sourceUrl": "https://opendart.fss.or.kr/",
@@ -201,7 +200,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-22T04:21:26+09:00",
+      "updatedAt": "2026-12-22T10:56:03+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -585,7 +584,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-22T04:21:27+09:00",
+      "updatedAt": "2026-12-22T10:56:12+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -969,7 +968,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-22T04:21:25+09:00",
+      "updatedAt": "2026-12-22T10:55:52+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -1353,7 +1352,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-22T04:21:28+09:00",
+      "updatedAt": "2026-12-22T10:56:28+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -1737,7 +1736,7 @@
         "currency": "CNY",
         "basis": "H1 예비, CNY million"
       },
-      "updatedAt": "2026-12-21T16:43:35+09:00",
+      "updatedAt": "2026-12-22T10:45:16+09:00",
       "verification": "official-monitor",
       "sourceLabel": "2026년 반기 실적예고",
       "sourceUrl": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-21/688110_20260721_8A63.pdf",
@@ -1903,7 +1902,7 @@
         "currency": "KRW",
         "basis": "연결, 누적 기준일 수 있음"
       },
-      "updatedAt": "2026-12-22T04:20:35+09:00",
+      "updatedAt": "2026-12-22T10:49:30+09:00",
       "verification": "official",
       "sourceLabel": "OpenDART 연결재무제표",
       "sourceUrl": "https://opendart.fss.or.kr/",
@@ -2130,7 +2129,7 @@
   ],
   "feed": [
     {
-      "id": "sse-2026-12-17-4128126570736012416",
+      "id": "sse-2026-12-17-5317011442072903790",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-12-17",
@@ -2141,7 +2140,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2026-12-17-3547573089615283169",
+      "id": "sse-2026-12-17-8317000126683449291",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-12-17",
@@ -2174,7 +2173,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2026-12-11-2085959345199060910",
+      "id": "sse-2026-12-11-4678852759805143581",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-12-11",
@@ -2229,7 +2228,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2026-12-01-7674726237664224964",
+      "id": "sse-2026-12-01-7081189382157484727",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-12-01",
@@ -2240,7 +2239,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2026-11-28-3709395421359441190",
+      "id": "sse-2026-11-28-5174882114452786450",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-11-28",
@@ -2251,7 +2250,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2026-11-28-5182330272030656646",
+      "id": "sse-2026-11-28-7364746595449910844",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2026-11-28",
@@ -2334,7 +2333,7 @@
       "name": "대만거래소 OpenAPI",
       "status": "live",
       "message": "대만 4사 월매출·분기실적 갱신 완료 (2026Q3)",
-      "checkedAt": "2026-12-22T04:21:28+09:00",
+      "checkedAt": "2026-12-22T10:56:28+09:00",
       "url": "https://openapi.twse.com.tw/"
     },
     {
@@ -2342,15 +2341,15 @@
       "name": "OpenDART",
       "status": "live",
       "message": "국내 2개사 재무·공시 갱신 완료",
-      "checkedAt": "2026-12-22T04:20:35+09:00",
+      "checkedAt": "2026-12-22T10:49:31+09:00",
       "url": "https://opendart.fss.or.kr/"
     },
     {
       "id": "sse",
       "name": "상하이거래소",
-      "status": "error",
-      "message": "데이터 요청 실패: <urlopen error [Errno 104] Connection reset by peer>",
-      "checkedAt": "2026-12-22T04:20:15+09:00",
+      "status": "live",
+      "message": "Dosilicon 최근 공시 6건 확인",
+      "checkedAt": "2026-12-22T10:45:16+09:00",
       "url": "https://www.sse.com.cn/"
     },
     {
@@ -2358,7 +2357,7 @@
       "name": "DRAMeXchange",
       "status": "live",
       "message": "DDR4/DDR5 현물가 2026-12-21 갱신 완료",
-      "checkedAt": "2026-12-22T04:20:16+09:00",
+      "checkedAt": "2026-12-22T10:45:19+09:00",
       "url": "https://www.dramexchange.com/"
     },
     {
@@ -2366,7 +2365,7 @@
       "name": "GDS 공식 IR",
       "status": "live",
       "message": "GDS 신규수주·백로그 갱신 완료",
-      "checkedAt": "2026-12-22T04:20:20+09:00",
+      "checkedAt": "2026-12-22T10:45:20+09:00",
       "url": "https://investors.gds-services.com/financial-information/quarterly-results/"
     },
     {
@@ -2374,12 +2373,12 @@
       "name": "VNET 공식 IR",
       "status": "live",
       "message": "VNET 신규수주·확약용량 갱신 완료",
-      "checkedAt": "2026-12-22T04:20:23+09:00",
+      "checkedAt": "2026-12-22T10:45:24+09:00",
       "url": "https://ir.vnet.com/financial-information/quarterly-results/"
     }
   ],
   "chinaServerOrders": {
-    "updatedAt": "2026-12-22T04:20:23+09:00",
+    "updatedAt": "2026-12-22T10:45:24+09:00",
     "note": "공식 IR 원문에서 확인되는 중국 IDC 신규수주와 백로그만 표시합니다.",
     "companies": [
       {
@@ -2387,7 +2386,7 @@
         "name": "GDS",
         "sourceLabel": "GDS 공식 IR · GDS 3Q26 Earnings Presentation",
         "sourceUrl": "https://investors.gds-services.com/static-files/8fba6d82-1d18-4bfe-952d-b982bab83946",
-        "updatedAt": "2026-12-22T04:20:20+09:00",
+        "updatedAt": "2026-12-22T10:45:20+09:00",
         "latest": {
           "label": "2Q26TD 신규수주",
           "value": 138,
@@ -2478,7 +2477,7 @@
         "name": "VNET",
         "sourceLabel": "VNET 공식 IR · Press Release",
         "sourceUrl": "https://ir.vnet.com/static-files/4e6384af-e95e-4838-9fa4-cad598c0dfef",
-        "updatedAt": "2026-12-22T04:20:23+09:00",
+        "updatedAt": "2026-12-22T10:45:24+09:00",
         "latest": {
           "label": "1Q26 YTD 신규수주",
           "value": 517,
@@ -2533,7 +2532,7 @@
     ]
   },
   "spotPrices": {
-    "updatedAt": "2026-12-22T04:20:16+09:00",
+    "updatedAt": "2026-12-22T10:45:19+09:00",
     "sourceLabel": "StockEasy / DRAMeXchange",
     "sourceUrl": "https://stockeasy.intellio.kr/market-analysis?tab=memory-prices",
     "note": "과거 90일은 StockEasy 메모리 화면 툴팁에서 수집했고, 이후 같은 DDR4 8Gb·DDR5 16Gb 품목의 공개 DRAMeXchange Session Average를 자동 누적합니다.",
