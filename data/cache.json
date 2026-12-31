@@ -3,7 +3,7 @@
   "title": "Fidelix Memory Radar",
   "subtitle": "메모리 업황과 피어 실적을 한 화면에서 추적합니다",
   "system": {
-    "lastRefresh": "2026-12-31T11:02:14+09:00",
+    "lastRefresh": "2026-12-31T20:28:31+09:00",
     "lastRefreshReason": "github-pages",
     "lastRefreshErrors": [
       "ESMT official IR monthly revenue: 데이터 요청 실패: HTTP Error 403: Forbidden"
@@ -34,7 +34,7 @@
         "currency": "KRW",
         "basis": "별도, 누적 기준일 수 있음"
       },
-      "updatedAt": "2026-12-31T10:55:47+09:00",
+      "updatedAt": "2026-12-31T20:27:42+09:00",
       "verification": "official",
       "sourceLabel": "OpenDART 연결재무제표",
       "sourceUrl": "https://opendart.fss.or.kr/",
@@ -200,7 +200,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-31T11:02:19+09:00",
+      "updatedAt": "2026-12-31T20:28:34+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -584,7 +584,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-31T11:02:20+09:00",
+      "updatedAt": "2026-12-31T20:28:35+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -968,7 +968,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-31T11:02:17+09:00",
+      "updatedAt": "2026-12-31T20:28:32+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -1352,7 +1352,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-31T11:02:22+09:00",
+      "updatedAt": "2026-12-31T20:28:36+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -1736,7 +1736,7 @@
         "currency": "CNY",
         "basis": "H1 예비, CNY million"
       },
-      "updatedAt": "2026-12-31T10:51:34+09:00",
+      "updatedAt": "2026-12-31T20:27:27+09:00",
       "verification": "official-monitor",
       "sourceLabel": "2026년 반기 실적예고",
       "sourceUrl": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-21/688110_20260721_8A63.pdf",
@@ -1902,7 +1902,7 @@
         "currency": "KRW",
         "basis": "연결, 누적 기준일 수 있음"
       },
-      "updatedAt": "2026-12-31T10:55:53+09:00",
+      "updatedAt": "2026-12-31T20:27:44+09:00",
       "verification": "official",
       "sourceLabel": "OpenDART 연결재무제표",
       "sourceUrl": "https://opendart.fss.or.kr/",
@@ -2129,24 +2129,68 @@
   ],
   "feed": [
     {
-      "id": "sse-2026-12-17-3422099128013047140",
+      "id": "sse-2027-01-01-5271276549421803218",
       "companyId": "dosilicon",
       "company": "Dosilicon",
-      "date": "2026-12-17",
-      "title": "东芯半导体股份有限公司章程",
+      "date": "2027-01-01",
+      "title": "关于使用自有资金支付募投项目部分款项并以超募资金等额置换的公告",
       "type": "공시",
-      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-17/688110_20261217_CZ0A.pdf",
+      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2027-01-01/688110_20270101_2ML0.pdf",
       "source": "SSE",
       "isNew": true
     },
     {
-      "id": "sse-2026-12-17-7606430760891911019",
+      "id": "sse-2027-01-01-4159759062442775488",
       "companyId": "dosilicon",
       "company": "Dosilicon",
-      "date": "2026-12-17",
-      "title": "关于变更注册资本、修订《公司章程》并办理工商变更登记的公告",
+      "date": "2027-01-01",
+      "title": "立信会计师事务所（特殊普通合伙）关于东芯半导体股份有限公司募集资金置换专项鉴证报告",
       "type": "공시",
-      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-17/688110_20261217_X79A.pdf",
+      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2027-01-01/688110_20270101_62UN.pdf",
+      "source": "SSE",
+      "isNew": true
+    },
+    {
+      "id": "sse-2027-01-01-7400897192513510079",
+      "companyId": "dosilicon",
+      "company": "Dosilicon",
+      "date": "2027-01-01",
+      "title": "关于使用超募资金置换预先投入募投项目自筹资金的公告",
+      "type": "공시",
+      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2027-01-01/688110_20270101_FGDJ.pdf",
+      "source": "SSE",
+      "isNew": true
+    },
+    {
+      "id": "sse-2027-01-01-1491097196550640299",
+      "companyId": "dosilicon",
+      "company": "Dosilicon",
+      "date": "2027-01-01",
+      "title": "关于使用部分暂时闲置募集资金进行现金管理的公告",
+      "type": "공시",
+      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2027-01-01/688110_20270101_KW9Q.pdf",
+      "source": "SSE",
+      "isNew": true
+    },
+    {
+      "id": "sse-2027-01-01-2363673120908691784",
+      "companyId": "dosilicon",
+      "company": "Dosilicon",
+      "date": "2027-01-01",
+      "title": "国泰海通证券股份有限公司关于东芯半导体股份有限公司使用部分暂时闲置募集资金进行现金管理的核查意见",
+      "type": "공시",
+      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2027-01-01/688110_20270101_MG7P.pdf",
+      "source": "SSE",
+      "isNew": true
+    },
+    {
+      "id": "sse-2027-01-01-1612806501316914025",
+      "companyId": "dosilicon",
+      "company": "Dosilicon",
+      "date": "2027-01-01",
+      "title": "国泰海通证券股份有限公司关于东芯半导体股份有限公司使用自有资金支付募投项目部分款项并以超募资金等额置换的核查意见",
+      "type": "공시",
+      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2027-01-01/688110_20270101_U93Y.pdf",
       "source": "SSE",
       "isNew": true
     },
@@ -2170,17 +2214,6 @@
       "type": "공시",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900698",
       "source": "OpenDART",
-      "isNew": true
-    },
-    {
-      "id": "sse-2026-12-11-5921922301545044539",
-      "companyId": "dosilicon",
-      "company": "Dosilicon",
-      "date": "2026-12-11",
-      "title": "关于2023年限制性股票激励计划预留授予部分第三个归属期、2024年限制性股票激励计划预留授予部分第二个归属期归属结果暨股份上市公告（定向发行股份）",
-      "type": "공시",
-      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-11/688110_20261211_OQQI.pdf",
-      "source": "SSE",
       "isNew": true
     },
     {
@@ -2225,39 +2258,6 @@
       "type": "공시",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900895",
       "source": "OpenDART",
-      "isNew": true
-    },
-    {
-      "id": "sse-2026-12-01-1893629874762422918",
-      "companyId": "dosilicon",
-      "company": "Dosilicon",
-      "date": "2026-12-01",
-      "title": "关于向香港联合交易所有限公司递交H股发行并上市申请的公告",
-      "type": "공시",
-      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-01/688110_20261201_FR2L.pdf",
-      "source": "SSE",
-      "isNew": true
-    },
-    {
-      "id": "sse-2026-11-28-8251605056293005945",
-      "companyId": "dosilicon",
-      "company": "Dosilicon",
-      "date": "2026-11-28",
-      "title": "关于上海证监局行政监管措施决定书的整改报告",
-      "type": "공시",
-      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-28/688110_20261128_D5KQ.pdf",
-      "source": "SSE",
-      "isNew": true
-    },
-    {
-      "id": "sse-2026-11-28-3331592854092153290",
-      "companyId": "dosilicon",
-      "company": "Dosilicon",
-      "date": "2026-11-28",
-      "title": "关于修订于H股发行并上市后适用的《公司章程（草案）》的公告",
-      "type": "공시",
-      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-28/688110_20261128_N963.pdf",
-      "source": "SSE",
       "isNew": true
     },
     {
@@ -2333,7 +2333,7 @@
       "name": "대만거래소 OpenAPI",
       "status": "live",
       "message": "대만 4사 월매출·분기실적 갱신 완료 (2026Q3)",
-      "checkedAt": "2026-12-31T11:02:22+09:00",
+      "checkedAt": "2026-12-31T20:28:36+09:00",
       "url": "https://openapi.twse.com.tw/"
     },
     {
@@ -2341,7 +2341,7 @@
       "name": "OpenDART",
       "status": "live",
       "message": "국내 2개사 재무·공시 갱신 완료",
-      "checkedAt": "2026-12-31T10:55:54+09:00",
+      "checkedAt": "2026-12-31T20:27:44+09:00",
       "url": "https://opendart.fss.or.kr/"
     },
     {
@@ -2349,15 +2349,15 @@
       "name": "상하이거래소",
       "status": "live",
       "message": "Dosilicon 최근 공시 6건 확인",
-      "checkedAt": "2026-12-31T10:51:34+09:00",
+      "checkedAt": "2026-12-31T20:27:27+09:00",
       "url": "https://www.sse.com.cn/"
     },
     {
       "id": "dramexchange",
       "name": "DRAMeXchange",
       "status": "live",
-      "message": "DDR4/DDR5 현물가 2026-12-30 갱신 완료",
-      "checkedAt": "2026-12-31T10:51:36+09:00",
+      "message": "DDR4/DDR5 현물가 2026-12-31 갱신 완료",
+      "checkedAt": "2026-12-31T20:27:29+09:00",
       "url": "https://www.dramexchange.com/"
     },
     {
@@ -2365,7 +2365,7 @@
       "name": "GDS 공식 IR",
       "status": "live",
       "message": "GDS 신규수주·백로그 갱신 완료",
-      "checkedAt": "2026-12-31T10:51:37+09:00",
+      "checkedAt": "2026-12-31T20:27:30+09:00",
       "url": "https://investors.gds-services.com/financial-information/quarterly-results/"
     },
     {
@@ -2373,12 +2373,12 @@
       "name": "VNET 공식 IR",
       "status": "live",
       "message": "VNET 신규수주·확약용량 갱신 완료",
-      "checkedAt": "2026-12-31T10:51:40+09:00",
+      "checkedAt": "2026-12-31T20:27:33+09:00",
       "url": "https://ir.vnet.com/financial-information/quarterly-results/"
     }
   ],
   "chinaServerOrders": {
-    "updatedAt": "2026-12-31T10:51:40+09:00",
+    "updatedAt": "2026-12-31T20:27:33+09:00",
     "note": "공식 IR 원문에서 확인되는 중국 IDC 신규수주와 백로그만 표시합니다.",
     "companies": [
       {
@@ -2386,7 +2386,7 @@
         "name": "GDS",
         "sourceLabel": "GDS 공식 IR · GDS 3Q26 Earnings Presentation",
         "sourceUrl": "https://investors.gds-services.com/static-files/8fba6d82-1d18-4bfe-952d-b982bab83946",
-        "updatedAt": "2026-12-31T10:51:37+09:00",
+        "updatedAt": "2026-12-31T20:27:30+09:00",
         "latest": {
           "label": "2Q26TD 신규수주",
           "value": 138,
@@ -2477,7 +2477,7 @@
         "name": "VNET",
         "sourceLabel": "VNET 공식 IR · Press Release",
         "sourceUrl": "https://ir.vnet.com/static-files/4e6384af-e95e-4838-9fa4-cad598c0dfef",
-        "updatedAt": "2026-12-31T10:51:40+09:00",
+        "updatedAt": "2026-12-31T20:27:33+09:00",
         "latest": {
           "label": "1Q26 YTD 신규수주",
           "value": 517,
@@ -2532,7 +2532,7 @@
     ]
   },
   "spotPrices": {
-    "updatedAt": "2026-12-31T10:51:36+09:00",
+    "updatedAt": "2026-12-31T20:27:29+09:00",
     "sourceLabel": "StockEasy / DRAMeXchange",
     "sourceUrl": "https://stockeasy.intellio.kr/market-analysis?tab=memory-prices",
     "note": "과거 90일은 StockEasy 메모리 화면 툴팁에서 수집했고, 이후 같은 DDR4 8Gb·DDR5 16Gb 품목의 공개 DRAMeXchange Session Average를 자동 누적합니다.",
@@ -2544,14 +2544,14 @@
         "unit": "USD",
         "color": "#2e7a8f",
         "latest": {
-          "date": "2026-12-30",
-          "sourceTime": "2026-12-30 18:10 GMT+8",
-          "average": 48.398,
-          "change": -1.51,
-          "dailyHigh": 61.0,
-          "dailyLow": 34.0,
-          "sessionHigh": 61.0,
-          "sessionLow": 34.0,
+          "date": "2026-12-31",
+          "sourceTime": "2026-12-31 18:10 GMT+8",
+          "average": 47.729,
+          "change": -1.38,
+          "dailyHigh": 60.0,
+          "dailyLow": 33.5,
+          "sessionHigh": 60.0,
+          "sessionLow": 33.5,
           "source": "DRAMeXchange"
         },
         "history": [
@@ -4264,6 +4264,17 @@
             "sessionHigh": 61.0,
             "sessionLow": 34.0,
             "source": "DRAMeXchange"
+          },
+          {
+            "date": "2026-12-31",
+            "sourceTime": "2026-12-31 18:10 GMT+8",
+            "average": 47.729,
+            "change": -1.38,
+            "dailyHigh": 60.0,
+            "dailyLow": 33.5,
+            "sessionHigh": 60.0,
+            "sessionLow": 33.5,
+            "source": "DRAMeXchange"
           }
         ]
       },
@@ -4274,10 +4285,10 @@
         "unit": "USD",
         "color": "#9a6f2e",
         "latest": {
-          "date": "2026-12-30",
-          "sourceTime": "2026-12-30 18:10 GMT+8",
-          "average": 37.6,
-          "change": -0.79,
+          "date": "2026-12-31",
+          "sourceTime": "2026-12-31 18:10 GMT+8",
+          "average": 37.4,
+          "change": -0.53,
           "dailyHigh": 58.0,
           "dailyLow": 23.4,
           "sessionHigh": 58.0,
@@ -5989,6 +6000,17 @@
             "sourceTime": "2026-12-30 18:10 GMT+8",
             "average": 37.6,
             "change": -0.79,
+            "dailyHigh": 58.0,
+            "dailyLow": 23.4,
+            "sessionHigh": 58.0,
+            "sessionLow": 23.4,
+            "source": "DRAMeXchange"
+          },
+          {
+            "date": "2026-12-31",
+            "sourceTime": "2026-12-31 18:10 GMT+8",
+            "average": 37.4,
+            "change": -0.53,
             "dailyHigh": 58.0,
             "dailyLow": 23.4,
             "sessionHigh": 58.0,
