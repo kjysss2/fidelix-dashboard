@@ -3,9 +3,10 @@
   "title": "Fidelix Memory Radar",
   "subtitle": "메모리 업황과 피어 실적을 한 화면에서 추적합니다",
   "system": {
-    "lastRefresh": "2026-12-31T20:28:31+09:00",
+    "lastRefresh": "2027-01-01T03:58:39+09:00",
     "lastRefreshReason": "github-pages",
     "lastRefreshErrors": [
+      "Macronix official IR monthly revenue: could not parse 2027 official monthly revenue JSON",
       "ESMT official IR monthly revenue: 데이터 요청 실패: HTTP Error 403: Forbidden"
     ],
     "refreshing": false,
@@ -34,7 +35,7 @@
         "currency": "KRW",
         "basis": "별도, 누적 기준일 수 있음"
       },
-      "updatedAt": "2026-12-31T20:27:42+09:00",
+      "updatedAt": "2027-01-01T03:57:47+09:00",
       "verification": "official",
       "sourceLabel": "OpenDART 연결재무제표",
       "sourceUrl": "https://opendart.fss.or.kr/",
@@ -44,17 +45,6 @@
         "중국 주요 주주·고객과의 거래가 실적 변동성을 키우는가?"
       ],
       "quarterlyHistory": [
-        {
-          "period": "2023Q4",
-          "revenue": 12826.108076999997,
-          "operatingIncome": 1011.063872,
-          "netIncome": -420.59376699999984,
-          "currency": "KRW",
-          "basis": "별도 단일분기(연간-1~3Q)",
-          "source": "OpenDART",
-          "operatingMargin": 7.882857885885568,
-          "netMargin": -3.279200241219049
-        },
         {
           "period": "2024Q1",
           "revenue": 9665.37282,
@@ -200,7 +190,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-31T20:28:34+09:00",
+      "updatedAt": "2027-01-01T03:57:14+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -584,7 +574,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-31T20:28:35+09:00",
+      "updatedAt": "2027-01-01T03:57:14+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -968,7 +958,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-31T20:28:32+09:00",
+      "updatedAt": "2027-01-01T03:57:14+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -1352,7 +1342,7 @@
         "currency": "TWD",
         "basis": "당월, NT$ million"
       },
-      "updatedAt": "2026-12-31T20:28:36+09:00",
+      "updatedAt": "2027-01-01T03:57:14+09:00",
       "verification": "official",
       "sourceLabel": "대만거래소 월매출",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -1736,7 +1726,7 @@
         "currency": "CNY",
         "basis": "H1 예비, CNY million"
       },
-      "updatedAt": "2026-12-31T20:27:27+09:00",
+      "updatedAt": "2027-01-01T03:57:26+09:00",
       "verification": "official-monitor",
       "sourceLabel": "2026년 반기 실적예고",
       "sourceUrl": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-21/688110_20260721_8A63.pdf",
@@ -1902,7 +1892,7 @@
         "currency": "KRW",
         "basis": "연결, 누적 기준일 수 있음"
       },
-      "updatedAt": "2026-12-31T20:27:44+09:00",
+      "updatedAt": "2027-01-01T03:57:53+09:00",
       "verification": "official",
       "sourceLabel": "OpenDART 연결재무제표",
       "sourceUrl": "https://opendart.fss.or.kr/",
@@ -1912,39 +1902,6 @@
         "LPDDR4X 공급 부족 효과는 언제 정상화되는가?"
       ],
       "quarterlyHistory": [
-        {
-          "period": "2023Q2",
-          "revenue": 37274.600164,
-          "operatingIncome": 5872.004055,
-          "netIncome": 3981.121365,
-          "currency": "KRW",
-          "basis": "연결 단일분기",
-          "source": "OpenDART",
-          "operatingMargin": 15.753365640850554,
-          "netMargin": 10.680520642700246
-        },
-        {
-          "period": "2023Q3",
-          "revenue": 39516.816967,
-          "operatingIncome": 4320.355428,
-          "netIncome": 6481.41033,
-          "currency": "KRW",
-          "basis": "연결 단일분기",
-          "source": "OpenDART",
-          "operatingMargin": 10.932954017040073,
-          "netMargin": 16.401650809609855
-        },
-        {
-          "period": "2023Q4",
-          "revenue": 34467.255854999996,
-          "operatingIncome": 4080.4286930000017,
-          "netIncome": 389.4052170000032,
-          "currency": "KRW",
-          "basis": "연결 단일분기(연간-1~3Q)",
-          "source": "OpenDART",
-          "operatingMargin": 11.838565594446864,
-          "netMargin": 1.12978305739856
-        },
         {
           "period": "2024Q1",
           "revenue": 42589.798341,
@@ -2129,7 +2086,7 @@
   ],
   "feed": [
     {
-      "id": "sse-2027-01-01-5271276549421803218",
+      "id": "sse-2027-01-01-1267488765810738491",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2027-01-01",
@@ -2140,7 +2097,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2027-01-01-4159759062442775488",
+      "id": "sse-2027-01-01-6653681139685172474",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2027-01-01",
@@ -2151,7 +2108,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2027-01-01-7400897192513510079",
+      "id": "sse-2027-01-01-4687361175268515616",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2027-01-01",
@@ -2162,7 +2119,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2027-01-01-1491097196550640299",
+      "id": "sse-2027-01-01-2861706106934130487",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2027-01-01",
@@ -2173,7 +2130,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2027-01-01-2363673120908691784",
+      "id": "sse-2027-01-01-1106663573907324349",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2027-01-01",
@@ -2184,7 +2141,7 @@
       "isNew": true
     },
     {
-      "id": "sse-2027-01-01-1612806501316914025",
+      "id": "sse-2027-01-01-3010834202846395050",
       "companyId": "dosilicon",
       "company": "Dosilicon",
       "date": "2027-01-01",
@@ -2332,8 +2289,8 @@
       "id": "twse",
       "name": "대만거래소 OpenAPI",
       "status": "live",
-      "message": "대만 4사 월매출·분기실적 갱신 완료 (2026Q3)",
-      "checkedAt": "2026-12-31T20:28:36+09:00",
+      "message": "4개사 월매출·36개월 이력 갱신 완료",
+      "checkedAt": "2027-01-01T03:57:14+09:00",
       "url": "https://openapi.twse.com.tw/"
     },
     {
@@ -2341,7 +2298,7 @@
       "name": "OpenDART",
       "status": "live",
       "message": "국내 2개사 재무·공시 갱신 완료",
-      "checkedAt": "2026-12-31T20:27:44+09:00",
+      "checkedAt": "2027-01-01T03:57:54+09:00",
       "url": "https://opendart.fss.or.kr/"
     },
     {
@@ -2349,7 +2306,7 @@
       "name": "상하이거래소",
       "status": "live",
       "message": "Dosilicon 최근 공시 6건 확인",
-      "checkedAt": "2026-12-31T20:27:27+09:00",
+      "checkedAt": "2027-01-01T03:57:26+09:00",
       "url": "https://www.sse.com.cn/"
     },
     {
@@ -2357,7 +2314,7 @@
       "name": "DRAMeXchange",
       "status": "live",
       "message": "DDR4/DDR5 현물가 2026-12-31 갱신 완료",
-      "checkedAt": "2026-12-31T20:27:29+09:00",
+      "checkedAt": "2027-01-01T03:57:28+09:00",
       "url": "https://www.dramexchange.com/"
     },
     {
@@ -2365,7 +2322,7 @@
       "name": "GDS 공식 IR",
       "status": "live",
       "message": "GDS 신규수주·백로그 갱신 완료",
-      "checkedAt": "2026-12-31T20:27:30+09:00",
+      "checkedAt": "2027-01-01T03:57:30+09:00",
       "url": "https://investors.gds-services.com/financial-information/quarterly-results/"
     },
     {
@@ -2373,12 +2330,12 @@
       "name": "VNET 공식 IR",
       "status": "live",
       "message": "VNET 신규수주·확약용량 갱신 완료",
-      "checkedAt": "2026-12-31T20:27:33+09:00",
+      "checkedAt": "2027-01-01T03:57:32+09:00",
       "url": "https://ir.vnet.com/financial-information/quarterly-results/"
     }
   ],
   "chinaServerOrders": {
-    "updatedAt": "2026-12-31T20:27:33+09:00",
+    "updatedAt": "2027-01-01T03:57:32+09:00",
     "note": "공식 IR 원문에서 확인되는 중국 IDC 신규수주와 백로그만 표시합니다.",
     "companies": [
       {
@@ -2386,7 +2343,7 @@
         "name": "GDS",
         "sourceLabel": "GDS 공식 IR · GDS 3Q26 Earnings Presentation",
         "sourceUrl": "https://investors.gds-services.com/static-files/8fba6d82-1d18-4bfe-952d-b982bab83946",
-        "updatedAt": "2026-12-31T20:27:30+09:00",
+        "updatedAt": "2027-01-01T03:57:30+09:00",
         "latest": {
           "label": "2Q26TD 신규수주",
           "value": 138,
@@ -2477,7 +2434,7 @@
         "name": "VNET",
         "sourceLabel": "VNET 공식 IR · Press Release",
         "sourceUrl": "https://ir.vnet.com/static-files/4e6384af-e95e-4838-9fa4-cad598c0dfef",
-        "updatedAt": "2026-12-31T20:27:33+09:00",
+        "updatedAt": "2027-01-01T03:57:32+09:00",
         "latest": {
           "label": "1Q26 YTD 신규수주",
           "value": 517,
@@ -2532,7 +2489,7 @@
     ]
   },
   "spotPrices": {
-    "updatedAt": "2026-12-31T20:27:29+09:00",
+    "updatedAt": "2027-01-01T03:57:28+09:00",
     "sourceLabel": "StockEasy / DRAMeXchange",
     "sourceUrl": "https://stockeasy.intellio.kr/market-analysis?tab=memory-prices",
     "note": "과거 90일은 StockEasy 메모리 화면 툴팁에서 수집했고, 이후 같은 DDR4 8Gb·DDR5 16Gb 품목의 공개 DRAMeXchange Session Average를 자동 누적합니다.",
